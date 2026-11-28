@@ -63,7 +63,7 @@ Along the first part it increases by one. Along the second part,
 ```
 
 Every step therefore increases $\Lambda$ by at most a factor of three.
-The first crossing of $T$, starting from $1<T$, has the required bound.
+The first crossing of $T$, starting from $1\lt T$, has the required bound.
 Equivalently, if $f\ge T$, take $(u,v)=(\lceil T\rceil,0)$;
 otherwise take $u=f$ and the smallest $v\le k$ that crosses $T$.
 

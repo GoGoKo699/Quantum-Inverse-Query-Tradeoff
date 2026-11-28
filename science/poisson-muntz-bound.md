@@ -28,7 +28,7 @@ be a finite Laurent polynomial with coefficients in an arbitrary Hilbert space. 
 \qquad
 |h_+|_1\le F,\quad |h_-|_1\le R
 }
-\tag{1}
+\qquad\text{(1)}
 ```
 
 whenever $v_h\ne0$, where $F,R$ are nonnegative integers. Set
@@ -44,7 +44,7 @@ For $|w|<1$, let $\mu_w$ be the product distribution of $N$ independent phases, 
 d\nu_w(e^{it})
  =\frac{1-|w|^2}{|e^{it}-w|^2}\,\frac{dt}{2\pi}.
 }
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Define
@@ -58,7 +58,7 @@ Define
  \frac{d\theta}{2\pi},
 \quad 0\le r<1.
 }
-\tag{3}
+\qquad\text{(3)}
 ```
 
 Thus $\rho_0$ is the output averaged over independent uniform phases. To draw the alternative, first choose one common angle $\theta$ uniformly and then draw the $N$ phases independently conditional on the mean $re^{i\theta}$. The coordinates need not be independent after that angle is averaged out.
@@ -81,7 +81,7 @@ D(\overline\rho_r,\rho_0)
              \log\frac1{1-r^2}}\right\}.
 }
 }
-\tag{4}
+\qquad\text{(4)}
 ```
 
 If $M=0$, the two states are identical and the right-hand side is zero. For $0\le r\le1/2$, a convenient consequence is
@@ -91,16 +91,16 @@ If $M=0$, the two states are identical and the right-hand side is zero. For $0\l
 D(\overline\rho_r,\rho_0)^2
  \le \frac{184}{3}\,B r^2.
 }
-\tag{5}
+\qquad\text{(5)}
 ```
 
-For $0<r\le1/2$, trace distance at least $0<\gamma\le1$ requires
+For $0\lt r\le1/2$, trace distance at least $0<\gamma\le1$ requires
 
 ```math
 {\displaystyle
 B\ge\frac{3\gamma^2}{184r^2}.
 }
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The theorem concerns the phase-averaged alternative in (3). The common-angle average is an explicit part of the hard distribution, including when controlled oracle calls are available.
@@ -142,7 +142,7 @@ m_w(n):=\mathbb E_{\nu_w}[z^n]
  \overline w^{-n},&n<0.
  \end{cases}
 }
-\tag{7}
+\qquad\text{(7)}
 ```
 
 For example, expand the two factors of
@@ -158,7 +158,7 @@ as absolutely convergent geometric series. Integrating $e^{int}$ selects their m
 \mathbb E_{\mu_w}[z^{h-k}]
  =\prod_{j=1}^N m_w(h_j-k_j).
 }
-\tag{8}
+\qquad\text{(8)}
 ```
 
 Let $c=\sqrt{1-|w|^2}$. In an environment with orthonormal basis indexed by the integers, define
@@ -180,7 +180,7 @@ and, for $a\ge1$,
  c\sum_{\ell=1}^a\overline w^{\,a-\ell}|-\ell\rangle.
 \end{aligned}
 }
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Use the convention that the inner product is conjugate-linear in its first argument. The precise Gram identity is
@@ -189,7 +189,7 @@ Use the convention that the inner product is conjugate-linear in its first argum
 {\displaystyle
 \boxed{\langle e_k(w)|e_h(w)\rangle=m_w(h-k).}
 }
-\tag{10}
+\qquad\text{(10)}
 ```
 
 Here is a verification of every sign case. If $0\le k\le h$, then
@@ -214,7 +214,7 @@ An empty sum at $k=0$ is zero. If $k=-b\le h=-a\le0$, with $b\ge a$, the same fi
  =w^{b-a}=w^{h-k}.
 ```
 
-If $k\le0\le h$, the positive and negative rays meet only at the vacuum, so their vacuum terms give $w^{-k}w^h=w^{h-k}$. Finally, $h<k$ follows by conjugate symmetry. These computations include $w=0$, with the usual polynomial convention $w^0=1$.
+If $k\le0\le h$, the positive and negative rays meet only at the vacuum, so their vacuum terms give $w^{-k}w^h=w^{h-k}$. Finally, $h\lt k$ follows by conjugate symmetry. These computations include $w=0$, with the usual polynomial convention $w^0=1$.
 
 Tensor the features over all coordinates:
 
@@ -224,7 +224,7 @@ Tensor the features over all coordinates:
 \qquad
 |\Phi_w\rangle=\sum_h |v_h\rangle\otimes|E_h(w)\rangle.
 }
-\tag{11}
+\qquad\text{(11)}
 ```
 
 Equations (8) and (10) imply
@@ -240,7 +240,7 @@ Equations (8) and (10) imply
  =\rho_w.
 \end{aligned}
 }
-\tag{12}
+\qquad\text{(12)}
 ```
 
 The order of $k,h$ in this Gram matrix is essential for a nonreal $w$. Since $\Psi(z)$ has norm one pointwise, $\mathrm{Tr}\rho_w=1$, and therefore
@@ -249,7 +249,7 @@ The order of $k,h$ in this Gram matrix is essential for a nonreal $w$. Since $\P
 {\displaystyle
 \|\Phi_w\|=1.
 }
-\tag{13}
+\qquad\text{(13)}
 ```
 
 ## 4. A contraction with a common radial weight
@@ -268,7 +268,7 @@ Expanding (11) in the environment basis gives
  =\sum_\ell c^{s(\ell)}
  |P_\ell(w,\overline w)\rangle\otimes|\ell\rangle,
 }
-\tag{14}
+\qquad\text{(14)}
 ```
 
 where
@@ -281,7 +281,7 @@ where
  w^{\,|h_+|_1-|\ell_+|_1}
  \overline w^{\,|h_-|_1-|\ell_-|_1}.
 }
-\tag{15}
+\qquad\text{(15)}
 ```
 
 All exponents in (15) are nonnegative. Each polynomial has degree at most $F$ in $w$ and at most $R$ in $\overline w$, and every contributing environment index satisfies
@@ -290,7 +290,7 @@ All exponents in (15) are nonnegative. Each polynomial has degree at most $F$ in
 {\displaystyle
 s(\ell)\le|\ell_+|_1+|\ell_-|_1\le M.
 }
-\tag{16}
+\qquad\text{(16)}
 ```
 
 Define the auxiliary vector
@@ -301,7 +301,7 @@ Define the auxiliary vector
  =c^M\sum_\ell |P_\ell(w,\overline w)\rangle
                    \otimes|\ell\rangle.
 }
-\tag{17}
+\qquad\text{(17)}
 ```
 
 On the finite environment subspace occurring in (14), let $B_w$ be diagonal with
@@ -326,7 +326,7 @@ Every diagonal entry belongs to $[c^M,1]$. Hence
 \chi_0=\Phi_0.
 }
 }
-\tag{18}
+\qquad\text{(18)}
 ```
 
 The norm bound follows from $`\|B_w\|\le1`$; the difference bound follows from
@@ -345,7 +345,7 @@ q(x)=\int_0^{2\pi}
        \chi_{\sqrt{x}e^{i\theta}}\rangle
  \,\frac{d\theta}{2\pi}.
 }
-\tag{19}
+\qquad\text{(19)}
 ```
 
 Equations (13) and (18) give
@@ -354,7 +354,7 @@ Equations (13) and (18) give
 {\displaystyle
 q(0)=1,\qquad |q(x)|\le1.
 }
-\tag{20}
+\qquad\text{(20)}
 ```
 
 A monomial $`w^a\overline w^{\,b}`$ becomes
@@ -370,7 +370,7 @@ Its angular average is zero unless $a=b$, when it is $x^a$. The bidegree restric
 q(x)=(1-x)^{M/2}p(x),
 \qquad p\in\mathbb R[x],\quad \deg p\le L.
 }
-\tag{21}
+\qquad\text{(21)}
 ```
 
 Taking the real part in (19) makes the surviving coefficients real. For $M>0$, (21) extends continuously to $x=1$, where it equals zero; thus $|q(x)|\le1$ on the closed interval as well. The case $M=0$ has already been separated.
@@ -381,7 +381,7 @@ Set $y=1-x$ and
 {\displaystyle
 Q(y)=q(1-y)=y^{M/2}p(1-y).
 }
-\tag{22}
+\qquad\text{(22)}
 ```
 
 Expanding the ordinary polynomial $p(1-y)$ shows that
@@ -398,7 +398,7 @@ These are $L+1$ distinct nonnegative exponents, whose sum is
 S=\sum_{j=0}^L\left(\frac M2+j\right)
  =\frac{(L+1)(M+L)}2.
 }
-\tag{23}
+\qquad\text{(23)}
 ```
 
 **Classical inequality used.** Newman's inequality states that for distinct nonnegative real exponents $\lambda_0,\ldots,\lambda_n$ and a real polynomial in their Müntz span,
@@ -409,7 +409,7 @@ S=\sum_{j=0}^L\left(\frac M2+j\right)
  \le11\left(\sum_{j=0}^n\lambda_j\right)
        \|Q\|_{[0,1]}.
 }
-\tag{24}
+\qquad\text{(24)}
 ```
 
 This is the upper bound in Theorem 1.1 of Borwein and Erdélyi's author-hosted paper, which attributes the result to Newman [1,2]. The relevant theorem permits a positive smallest exponent; the additional hypotheses in that paper's separate positive-interval theorem are not needed here.
@@ -428,7 +428,7 @@ Integration from $0$ to $r^2$, together with $q(0)=1$, gives
 1-q(r^2)
  \le11S\log\frac1{1-r^2}.
 }
-\tag{25}
+\qquad\text{(25)}
 ```
 
 ## 6. Return to normalized physical states
@@ -447,7 +447,7 @@ A finite angle register suffices. By (14)–(15), every component of $\Phi_{re^{
  &=K^{-1/2}\sum_{j=0}^{K-1}|j\rangle|\Phi_0\rangle.
 \end{aligned}
 }
-\tag{26}
+\qquad\text{(26)}
 ```
 
 Tracing out the angle register and feature environment yields
@@ -460,7 +460,7 @@ A=\langle\Omega_0|\Omega_r\rangle
    \langle\Phi_0|\Phi_{re^{i\theta}}\rangle
    \,\frac{d\theta}{2\pi}.
 }
-\tag{27}
+\qquad\text{(27)}
 ```
 
 The equality with the integral follows from the same finite-frequency calculation.
@@ -472,7 +472,7 @@ At each angle, (18) bounds the change in this overlap caused by replacing $\Phi_
 \mathrm{Re}A
  \ge q(r^2)-(1-c^M).
 }
-\tag{28}
+\qquad\text{(28)}
 ```
 
 Let
@@ -494,7 +494,7 @@ Combining this with (25) and (28),
 1-\mathrm{Re}A
  \le\left(11S+\frac M2\right)\ell_r.
 }
-\tag{29}
+\qquad\text{(29)}
 ```
 
 Trace distance is contractive under partial trace. The normalized trace distance between two unit pure states with overlap $A$ is
@@ -532,7 +532,7 @@ Therefore
 11(L+1)(M+L)+M
  \le44B+B\le46B.
 }
-\tag{30}
+\qquad\text{(30)}
 ```
 
 For $r\le1/2$,
@@ -542,7 +542,7 @@ For $r\le1/2$,
 \log\frac1{1-r^2}
  \le\frac{r^2}{1-r^2}\le\frac43r^2.
 }
-\tag{31}
+\qquad\text{(31)}
 ```
 
 Equations (30) and (31) prove (5), and rearranging (5) proves (6). The constants are deliberately conservative.
