@@ -25,7 +25,7 @@ For all three rows, if $0<\varepsilon\le1/4$, every such test satisfies
 {\displaystyle
 \boxed{F+R+FR\ge\frac{1}{4096\varepsilon^2}.}
 }
-\tag{1}
+\qquad\text{(1)}
 ```
 
 The dimension conditions are sufficient conditions for these proofs. The query constructions in [Dicke probes](dicke-probe.md) and the budget allocation in [Resource frontier](resource-frontier.md) give the corresponding upper bounds in every dimension.
@@ -51,7 +51,7 @@ Then
 a(U_z)=\langle u_d|U_z|u_d\rangle
        =\frac1d\sum_{j=1}^d z_j.
 }
-\tag{2}
+\qquad\text{(2)}
 ```
 
 In the null ensemble, the $z_j$ are independent uniform phases. In the alternative, draw $\theta$ uniformly and, conditional on it, draw the $z_j$ independently from the Poisson law with mean
@@ -75,7 +75,7 @@ D(\rho_{\mathrm P},\rho_{\mathrm H})^2
  \qquad L=\min\{F,R\}.
 \end{aligned}
 }
-\tag{3}
+\qquad\text{(3)}
 ```
 
 For the second inequality, use the coefficient bound $46B$ and
@@ -95,7 +95,7 @@ Independence gives the exact null second moment
         \mathbb E[z_j\overline z_k]
  =\frac1d.
 }
-\tag{4}
+\qquad\text{(4)}
 ```
 
 For the alternative, conditional on $\theta$,
@@ -107,7 +107,7 @@ For the alternative, conditional on $\theta$,
  =\frac{1-|w|^2}{d}
  =\frac{1-4\varepsilon^2}{d}\le\frac1d.
 }
-\tag{5}
+\qquad\text{(5)}
 ```
 
 The covariance cross terms vanish because the centered phases are conditionally independent. Averaging (5) over $\theta$ preserves the bound.
@@ -119,7 +119,7 @@ For any final acceptance effect $0\le T\le I$,
 |\mathrm{tr}(T\rho)-\mathrm{tr}(T\sigma)|
  \le D(\rho,\sigma).
 }
-\tag{6}
+\qquad\text{(6)}
 ```
 
 We will combine required acceptance gaps with the upper bound (3).
@@ -135,7 +135,7 @@ H_0:\ |a(U)|\le\varepsilon/100,
 \qquad
 H_1:\ |a(U)|\ge\varepsilon
 }
-\tag{7}
+\qquad\text{(7)}
 ```
 
 satisfies (1).
@@ -148,7 +148,7 @@ We first prove the result for the uniform source and target. By (4) and Markov's
  \Pr_{\mathrm H}\{|a|>\varepsilon/100\}
  \le\frac{10^4}{d\varepsilon^2}.
 }
-\tag{8}
+\qquad\text{(8)}
 ```
 
 If $|a|<\varepsilon$ under the alternative, the reverse triangle inequality and $|w|=2\varepsilon$ imply $|a-w|>\varepsilon$. Applying Markov's inequality to $|a-w|^2$ in (5) gives
@@ -159,7 +159,7 @@ If $|a|<\varepsilon$ under the alternative, the reverse triangle inequality and 
  \Pr_{\mathrm P}\{|a|<\varepsilon\}
  \le\frac1{d\varepsilon^2}.
 }
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Thus
@@ -168,7 +168,7 @@ Thus
 {\displaystyle
 \delta_0\le10^{-2},\qquad \delta_1\le10^{-6}.
 }
-\tag{10}
+\qquad\text{(10)}
 ```
 
 Let acceptance mean the answer $H_1$. On the null good event, acceptance is at most $1/3$, and on the null bad event it is at most one. On the alternative good event, acceptance is at least $2/3$, and on its bad event it is at least zero. Hence
@@ -191,7 +191,7 @@ D(\rho_{\mathrm P},\rho_{\mathrm H})
  \ge\frac13-\frac23(\delta_0+\delta_1)
  \ge0.326666>\frac8{25}.
 }
-\tag{11}
+\qquad\text{(11)}
 ```
 
 This uses the original unconditioned ensembles, so no conditional-distribution normalization enters the proof.
@@ -204,7 +204,7 @@ D(\rho_{\mathrm P},\rho_{\mathrm H})^2
  <\frac{736}{3\cdot4096}
  =\frac{23}{384}<\frac1{16},
 }
-\tag{12}
+\qquad\text{(12)}
 ```
 
 and therefore $D<1/4$, contradicting (11). This proves (1) for the uniform pair. Section 5 below transfers it to every fixed known pair $s,g$.
@@ -220,7 +220,7 @@ The uniform-phase null in (4) has a small random overlap. To obtain an exact-zer
 \langle g|\widetilde U|s\rangle=0,\qquad
 \|\widetilde U-U\|\le2|\langle g|U|s\rangle|.
 }
-\tag{13}
+\qquad\text{(13)}
 ```
 
 The same norm bound holds for their inverses.
@@ -250,7 +250,7 @@ c&\overline a\\
 -a&c
 \end{pmatrix},
 }
-\tag{14}
+\qquad\text{(14)}
 ```
 
 and let $V$ be the identity on the orthogonal complement. The identity
@@ -274,7 +274,7 @@ The two nontrivial eigenvalues of $V$ are $c\pm i|a|$. Consequently
  \le\sqrt2\,|a|\le2|a|.
 \end{aligned}
 }
-\tag{15}
+\qquad\text{(15)}
 ```
 
 Set $\widetilde U=VU$. Right multiplication by a unitary preserves the operator norm, so (13) follows.
@@ -299,7 +299,7 @@ For any fixed pair of unitaries $U,\widetilde U$, an algorithm using at most $q$
 D(\rho(U),\rho(\widetilde U))
  \le q\|U-\widetilde U\|.
 }
-\tag{16}
+\qquad\text{(16)}
 ```
 
 To see this, purify the algorithm and replace one oracle call at a time. At a forward slot, the Euclidean distance between the two resulting state vectors increases by at most $`\|U-\widetilde U\|`$. At an inverse slot the same bound holds because
@@ -315,7 +315,7 @@ For budgets $F,R$, use $q\le M=F+R$. Applying (13) in (16) gives
 D(\rho(U),\rho(\widetilde U))
  \le2M|a(U)|.
 }
-\tag{17}
+\qquad\text{(17)}
 ```
 
 ## 4. The exact-zero overlap promise
@@ -328,7 +328,7 @@ $d\ge16\varepsilon^{-4}$, and any known normalized source and target states. Eve
 H_0:\ a(U)=0,\qquad
 H_1:\ |a(U)|\ge\varepsilon
 }
-\tag{18}
+\qquad\text{(18)}
 ```
 
 satisfies (1).
@@ -348,7 +348,7 @@ D(\rho_{\mathrm H},\rho_{\mathrm Z})
  =\frac{2M}{\sqrt d}.
 \end{aligned}
 }
-\tag{19}
+\qquad\text{(19)}
 ```
 
 The corrected oracle is a valid member of the arbitrary-unitary input class. The correcting rotation is used to define a hard input distribution; it is not an operation the algorithm is asked to implement.
@@ -371,7 +371,7 @@ D(\rho_{\mathrm P},\rho_{\mathrm H})
  \ge\frac13-\frac{2}{3d\varepsilon^2}
               -\frac{2M}{\sqrt d}.
 }
-\tag{20}
+\qquad\text{(20)}
 ```
 
 Suppose, for contradiction, that
@@ -399,12 +399,12 @@ D(\rho_{\mathrm P},\rho_{\mathrm H})
  \frac13-\frac1{384}-\frac1{8192}
  =\frac{8125}{24576}>\frac14.
 }
-\tag{21}
+\qquad\text{(21)}
 ```
 
 The Poisson–Müntz bound gives $D<1/4$ under the same small-budget assumption, exactly as in (12). This contradiction proves (1). Section 5 transfers the result to arbitrary known source and target states. $\square$
 
-In probability-threshold notation $p_0=\varepsilon^2$, the theorem states a necessary budget $B\ge1/(4096p_0)$ when $0<p_0\le1/16$ and $d\ge16p_0^{-2}$.
+In probability-threshold notation $p_0=\varepsilon^2$, the theorem states a necessary budget $B\ge1/(4096p_0)$ when $0\lt p_0\le1/16$ and $d\ge16p_0^{-2}$.
 
 ## 5. Arbitrary known source and target states
 
@@ -428,7 +428,7 @@ Then
 \langle g|U'|s\rangle
  =\langle u_d|U|u_d\rangle.
 }
-\tag{22}
+\qquad\text{(22)}
 ```
 
 One query to $U'$ is simulated using one forward query to $U$, with known gates $A,C$. One query to $U'^\dagger=A^\dagger U^\dagger C^\dagger$ uses one inverse query. The same statement holds for controlled calls because all basis-change gates are known.
@@ -450,7 +450,7 @@ For the diagonal hard family in (2),
 \tau(U_z)=\frac1d\sum_{j=1}^d z_j
         =\langle u_d|U_z|u_d\rangle.
 }
-\tag{23}
+\qquad\text{(23)}
 ```
 
 A test for normalized-trace magnitude on arbitrary $d$-dimensional unitaries must in particular work on this diagonal family. Equations (3)–(12) therefore apply directly to such a test, with arbitrary ancillas and controls already allowed.
@@ -464,7 +464,7 @@ $d\ge10^6\varepsilon^{-2}$, every test correct with probability at least $2/3$ o
 \quad\text{versus}\quad
 |\tau(U)|\ge\varepsilon
 }
-\tag{24}
+\qquad\text{(24)}
 ```
 
 satisfies (1).
@@ -484,7 +484,7 @@ Its overlap under the oracle on the second register is
  =\frac1d\sum_{j=1}^d\langle j|U|j\rangle
  =\tau(U).
 }
-\tag{25}
+\qquad\text{(25)}
 ```
 
 Each forward or inverse call to $I\otimes U$ uses one corresponding call to $U$. The known-state Dicke test, with the fixed-ratio gap analysis in [Resource frontier](resource-frontier.md), therefore applies to normalized trace with the same directional query budgets. For $d=2^n$, the known source, target, and projector in (25) are implemented by Bell-state preparation and its inverse; their gates and the two-register workspace are part of the ordinary resource accounting.
@@ -511,7 +511,7 @@ Thus, for $0<\eta\le1/16$ and $d\ge62500\eta^{-2}$,
 {\displaystyle
 F+R+FR\ge\frac1{65536\eta^2}.
 }
-\tag{26}
+\qquad\text{(26)}
 ```
 
 The same conclusion holds for additive estimation of $|\tau(U)|$, using (24). An estimate of the complex amplitude or normalized trace within complex absolute error $\eta$ also yields such a magnitude estimate by the reverse triangle inequality. Equation (26) is a lower-bound consequence of the testing reduction.

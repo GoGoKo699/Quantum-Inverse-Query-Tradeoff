@@ -47,15 +47,15 @@ C_{\kappa,\mathrm{opt}}
 See [the model and exact statements](science/model.md) and
 [the complete budget-allocation and cost proof](science/resource-frontier.md).
 
-## How the two bounds meet
+## Run the transition test
 
-An inverse call on the known target can prepare a copy of an unknown direction
-orthogonal to the source. A failed preparation is itself a charged detection
-event. Known-state tests and controlled permutations place the successful
-copies among source registers in a symmetric Dicke state. After the forward
-calls, counting target outcomes detects a departure from the null's fixed
-count. Exact second and fourth moments make this guarantee uniform over the
-whole alternative promise.
+1. **Choose the trial schedule.** Use the [budget allocation](science/resource-frontier.md#3-allocating-arbitrary-directional-budgets) for the supplied precision and call caps. If inverse calls are more abundant, exchange source and target and test the inverse operation. The small-minority-budget schedule uses ordinary prepare–query–measure trials in the abundant direction.
+2. **Calibrate and load each Dicke block.** Prepare the target and apply the supplied inverse once per specimen. Undo the known source preparation, test for zero, and reapply the source preparation on the complementary outcome. A source hit detects the transition for that block. Otherwise retain the orthogonal specimen. Prepare the known fixed-weight mask, [route the specimens](science/implementation.md#3-reversible-routing-with-clean-workspace) among source-state blanks, and erase the routing records and mask coherently.
+3. **Query, measure, and decide.** Apply the forward operation once per output slot, test for the known target, and count target outcomes. A count different from the number of retained specimens is a detection. The [tuned schedule](science/resource-frontier.md#2-tuning-a-block-without-overshooting-the-gap) runs 20 independent blocks and reports the high-amplitude case if any block detects it. The [streaming circuit](science/implementation.md#53-querying-and-measuring-emitted-registers) emits, queries, and measures one slot at a time.
+
+For normalized-trace magnitude, use the known maximally entangled state as both source and target, with the unitary acting on one register as in the [trace corollary](science/model.md#corollary-normalized-trace-magnitude). Count every attempted calibration and every oracle call used. The [physical resource account](science/implementation.md#7-precision-and-total-physical-cost) also charges state preparation, known gates, memory and finite precision.
+
+## How the two bounds meet
 
 The converse represents a general query algorithm by a normalized vector
 Laurent polynomial. A Poisson-phase purification and an average over its
