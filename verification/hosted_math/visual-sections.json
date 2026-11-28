@@ -1,0 +1,16 @@
+{
+  "README.md": [
+    "Run the transition test"
+  ],
+  "science/implementation.md": [
+    "1. Charged known-state operations",
+    "3. Reversible routing with clean workspace",
+    "5.3 Querying and measuring emitted registers"
+  ],
+  "science/dicke-probe.md": [
+    "Return amplitude and the exact decision probability"
+  ],
+  "science/resource-frontier.md": [
+    "2. Tuning a block without overshooting the gap"
+  ]
+}
